@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "parcela-frontend",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "Proinvest-FRONT/parcela-app", "run", "dev", "--", "--host"],
+      "port": 5173
+    }
+  ]
+}
